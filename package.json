@@ -46,8 +46,8 @@
 		"@timbic/eslint-config": "1.2.7",
 		"bumpp": "12.3.0",
 		"husky": "9.1.7",
-		"lint-staged": "17.7.0",
-		"tsdown": "0.23.10",
+		"lint-staged": "17.7.1",
+		"tsdown": "0.23.11",
 		"typescript": "6.0.3"
 	},
 	"lint-staged": {
