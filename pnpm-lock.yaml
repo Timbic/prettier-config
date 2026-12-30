@@ -202,8 +202,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(@prettier/plugin-oxc@0.2.5)(prettier-plugin-astro@1.1.2(prettier@3.10.3))(prettier@3.10.3)
       prettier-plugin-yaml:
-        specifier: ^1.4.3
-        version: 1.4.3(prettier@3.10.3)
+        specifier: ^1.5.0
+        version: 1.5.0(prettier@3.10.3)
     devDependencies:
       '@timbic/eslint-config':
         specifier: 1.2.8
@@ -1088,11 +1088,11 @@ packages:
       prettier-plugin-svelte:
         optional: true
 
-  prettier-plugin-yaml@1.4.3:
-    resolution: {integrity: sha512-1aIEkZXSwBgV/h4ykhgA8jJSxc4+nDVVvyhlZIHtUAGprCtJwoIX/C1WFXRY6U9J3BbDwR4hg6QOnFmhIyDWVA==}
+  prettier-plugin-yaml@1.5.0:
+    resolution: {integrity: sha512-VRICrU4BhcDjrtwxIEziN3Xe5JdxJX8+IbPMO5cMbBzvL+xGetNdZvAQMjJ9ovxnV/8GXQ+n4LBm6nm6pIOPfw==}
     engines: {node: '>=20'}
     peerDependencies:
-      prettier: ^3.8.0
+      prettier: ^3.10.0
 
   prettier@3.10.3:
     resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
@@ -1993,7 +1993,7 @@ snapshots:
       '@prettier/plugin-oxc': 0.2.5
       prettier-plugin-astro: 1.1.2(prettier@3.10.3)
 
-  prettier-plugin-yaml@1.4.3(prettier@3.10.3):
+  prettier-plugin-yaml@1.5.0(prettier@3.10.3):
     dependencies:
       prettier: 3.10.3
       yaml: 2.9.1
